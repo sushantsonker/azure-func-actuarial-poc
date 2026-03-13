@@ -1,0 +1,13 @@
+{
+  "submission_id": "SUB-1001",
+  "client_name": "Atlas Freight Solutions",
+  "industry": "regional trucking",
+  "state": "NJ",
+  "annual_revenue": 18500000,
+  "employee_count": 72,
+  "requested_coverage": ["general_liability", "commercial_auto", "umbrella"],
+  "current_premium": 610000,
+  "loss_runs_3yr": 4,
+  "prior_rate_change_pct": 7.5,
+  "notes": "Expanded fleet in Q4 and added one warehouse."
+}
